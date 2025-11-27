@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pt
+*.npy
+data/
+results/
+*.png
